@@ -22,6 +22,8 @@
 </p>
 
 <p align="center">
+  <a href="https://www.npmjs.com/package/fatesense-mcp">npm (<code>npx -y fatesense-mcp</code>)</a> ·
+  <a href="https://registry.modelcontextprotocol.io/v0/servers?search=fatesense">Official MCP Registry</a> ·
   <a href="https://fatesense.app">Live Web Tools (Zero Login)</a> ·
   <a href="https://fatesense.app/tools/bazi-calculator">BaZi Calculator</a> ·
   <a href="https://fatesense.app/tools/bazi-compatibility">BaZi Compatibility</a> ·
@@ -53,15 +55,19 @@ Ask any frontier LLM to compute a Chinese BaZi (Four Pillars of Destiny) or Zi W
 | `calculate_bazi_compatibility` | `tyme4ts` | Dual-chart comparison checking Classical Five-Stem Unions (`天干五合`), Spouse Palace Six-Harmony / Six-Clash, and combined Five-Element balance |
 | `calculate_ziwei_astrolabe` | `iztro` | True-lunar Zi Wei Dou Shu 12 Palaces, Five Elements Bureau, Life/Body Master, 14 Major Stars, brightness levels, and Four Transformations |
 | `get_daily_almanac` | `tyme4ts` | Chinese Daily Almanac (*Huangli / Tong Shu*): lunar date, Solar Term, Twelve Duty Officers, 28 Lunar Mansions, and traditional Yi/Ji activities |
-| `lookup_fatesense_knowledge` | `fatesense.app` | Canonical links into FateSense's 730+ page bilingual reference library (complete 120-chapter *Qiong Tong Bao Jian* classics, 2027 Chinese Zodiac, 60 Jiazi Day Pillars, 10 Gods, 64 I Ching Hexagrams, 60 Fortune Sticks, `/methodology`, `/llms.txt`) |
+| `lookup_fatesense_knowledge` | `fatesense.app` | Canonical links into FateSense's 790+ page bilingual reference library (complete 120-chapter *Qiong Tong Bao Jian* classics, 2027 Chinese Zodiac, `/compare`, `/prompts`, `/faq`, 60 Jiazi Day Pillars, 10 Gods, 64 I Ching Hexagrams, 60 Fortune Sticks, `/methodology`, `/llms.txt`) |
 
 ---
 
 ## Quick Start (Claude Desktop / Cursor / Windsurf)
 
-### Option A — Instant Run via `npx` (Recommended once published to npm)
+### Option A — Instant Run via `npx` (Recommended · Published on npm & Official MCP Registry)
 
-Add this to Claude Desktop (`claude_desktop_config.json`) or Cursor (`mcp.json`):
+Published on **[npm (`fatesense-mcp`)](https://www.npmjs.com/package/fatesense-mcp)** and indexed in the **[Official MCP Registry (`io.github.BENZEMA216/fatesense-mcp`)](https://registry.modelcontextprotocol.io/v0/servers?search=fatesense)**.
+
+- **1-Click Cursor Install**: [`cursor://anysphere.cursor-deeplink/mcp/install?name=fatesense&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsImZhdGVzZW5zZS1tY3AiXX0=`](cursor://anysphere.cursor-deeplink/mcp/install?name=fatesense&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsImZhdGVzZW5zZS1tY3AiXX0=)
+
+Or add this to Claude Desktop (`claude_desktop_config.json`) or Cursor (`mcp.json`):
 
 ```json
 {
